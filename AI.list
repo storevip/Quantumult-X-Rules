@@ -74,6 +74,7 @@ host-suffix, clau.de, AI
 host-suffix, claude.ai, AI
 host-suffix, claude.app, AI
 host-suffix, claude.com, AI
+host-suffix, claude.dev, AI
 host-suffix, claude.new, AI
 host-suffix, claude.site, AI
 host-suffix, claudepages.dev, AI
@@ -109,6 +110,7 @@ host-suffix, deepmind.com, AI
 host-suffix, deepmind.google, AI
 host-suffix, gemini.google, AI
 host-suffix, gemini.google.com, AI
+host-suffix, gemma.ai, AI
 host-suffix, generativeai.google, AI
 host-suffix, generativelanguage.googleapis.com, AI
 host-suffix, notebooklm.google, AI
@@ -128,6 +130,7 @@ host-suffix, aida.googleapis.com, AI
 host-suffix, aisandbox-pa.googleapis.com, AI
 host-suffix, antigravity-unleash.goog, AI
 host-suffix, flow.google, AI
+host-suffix, flow.google.com, AI
 host-suffix, geller-pa.googleapis.com, AI
 host-suffix, gemini.gstatic.com, AI
 host-suffix, jules.google, AI
